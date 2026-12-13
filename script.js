@@ -1,5 +1,5 @@
 /* Backend URL - hosting ke baad isko apne live API URL se badalna */
-const API = "http://localhost:5000/api";
+const API = "https://lumen-backend-8un1.onrender.com/api";
 
 const $ = (id) => document.getElementById(id);
 let token = localStorage.getItem("token") || "";
