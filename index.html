@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Lumen Studio - Design that converts</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="glow glow-a"></div>
+<div class="glow glow-b"></div>
+
+<header class="nav">
+  <a class="brand" href="#top"><span class="dot"></span>Lumen<span class="brand-2">Studio</span></a>
+  <nav class="links">
+    <a href="#services">Services</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#work">Work</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="nav-actions">
+    <button class="btn btn-ghost" id="loginBtn">Log in</button>
+    <button class="btn btn-primary" id="signupBtn">Start a project</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <p class="pill"><span class="pulse"></span> Booking 2 projects for January</p>
+    <h1>We design websites that <em>earn</em> their keep.</h1>
+    <p class="hero-sub">Strategy, design and code for businesses that want a site which looks premium and actually brings enquiries.</p>
+    <div class="hero-cta">
+      <a class="btn btn-primary btn-lg" href="#contact">Get a free audit</a>
+      <a class="btn btn-ghost btn-lg" href="#work">View our work</a>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat"><strong>120+</strong><span>sites launched</span></div>
+      <div class="stat"><strong>4.9</strong><span>average rating</span></div>
+      <div class="stat"><strong>7 days</strong><span>to first draft</span></div>
+    </div>
+  </section>
+
+  <section class="logos">
+    <p>Trusted by teams at</p>
+    <div class="logo-row">
+      <span>Northwind</span><span>Kalpana</span><span>Orbit</span><span>Verde</span><span>Meraki</span>
+    </div>
+  </section>
+
+  <section id="services" class="section">
+    <div class="section-head">
+      <h2>What you get</h2>
+      <p>Three things, done to a standard you can show a client.</p>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <div class="icon">◈</div>
+        <h3>Brand &amp; design</h3>
+        <p>A visual system built around your business, not a template with your logo dropped in.</p>
+      </article>
+      <article class="card">
+        <div class="icon">⚡</div>
+        <h3>Build &amp; ship</h3>
+        <p>Hand-coded frontends, clean backend, deployed on a domain you own with SSL and backups.</p>
+      </article>
+      <article class="card">
+        <div class="icon">◎</div>
+        <h3>Growth &amp; care</h3>
+        <p>Analytics, SEO basics and monthly changes, so the site keeps improving after launch.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="pricing" class="section">
+    <div class="section-head">
+      <h2>Simple pricing</h2>
+      <p>Fixed price. No hourly surprises.</p>
+    </div>
+    <div class="grid-3">
+      <article class="card price">
+        <h3>Starter</h3>
+        <p class="amount">₹15,000</p>
+        <ul><li>1 page landing site</li><li>Mobile responsive</li><li>Contact form</li><li>7 day delivery</li></ul>
+        <button class="btn btn-ghost full">Choose Starter</button>
+      </article>
+      <article class="card price featured">
+        <span class="tag">Most picked</span>
+        <h3>Business</h3>
+        <p class="amount">₹35,000</p>
+        <ul><li>Up to 5 pages</li><li>Login &amp; dashboard</li><li>Database + admin panel</li><li>Hosting setup</li></ul>
+        <button class="btn btn-primary full">Choose Business</button>
+      </article>
+      <article class="card price">
+        <h3>Custom</h3>
+        <p class="amount">Let's talk</p>
+        <ul><li>Payments &amp; APIs</li><li>Multi-role accounts</li><li>Dedicated support</li><li>Priority timeline</li></ul>
+        <button class="btn btn-ghost full">Book a call</button>
+      </article>
+    </div>
+  </section>
+
+  <section id="work" class="section">
+    <div class="quote-card">
+      <p class="quote">"They rebuilt our site in nine days. Enquiries went from two a month to eleven a week. It paid for itself in the first fortnight."</p>
+      <p class="who">Ritika Menon &middot; Founder, Verde Interiors</p>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="contact-wrap">
+      <div class="contact-copy">
+        <h2>Tell us what you're building</h2>
+        <p>Fill this in and you'll hear back within one working day, with a plan and a price. No sales calls.</p>
+        <p class="mini">Or email <a href="#">hello@lumen.example</a></p>
+      </div>
+      <form id="contactForm" class="form">
+        <input id="cName" type="text" placeholder="Your name" required />
+        <input id="cEmail" type="email" placeholder="Email address" required />
+        <textarea id="cMessage" rows="4" placeholder="What do you need?" required></textarea>
+        <button class="btn btn-primary full" type="submit">Send enquiry</button>
+        <p id="contactMsg" class="note"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="foot-row">
+    <p>&copy; <span id="year"></span> Lumen Studio</p>
+    <p class="foot-links"><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a></p>
+  </div>
+</footer>
+
+<div class="modal hidden" id="authModal">
+  <div class="modal-card">
+    <button class="modal-close" id="closeModal">&times;</button>
+    <h2 id="authTitle">Welcome back</h2>
+    <p class="modal-sub" id="authSub">Log in to see your enquiries.</p>
+    <form id="authForm" class="form">
+      <input id="aName" type="text" placeholder="Full name" class="hidden" />
+      <input id="aEmail" type="email" placeholder="Email address" required />
+      <input id="aPassword" type="password" placeholder="Password (min 6 characters)" required />
+      <button class="btn btn-primary full" type="submit" id="authSubmit">Log in</button>
+      <p id="authMsg" class="note"></p>
+    </form>
+    <p class="modal-switch">
+      <span id="switchText">New here?</span>
+      <button id="switchMode" class="text-btn">Create an account</button>
+    </p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
